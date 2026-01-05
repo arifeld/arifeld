@@ -1,4 +1,13 @@
-## Hi there 👋
+## Welcome to my profile👋
+
+Graduate with a Bachelor of Engineering (Honours) and Bachelor of Computer Science, specialising in Software Engineering and Advanced Computer Science.
+
+Passion for creating real value through technology across both the commercial and not-for-profit space.
+
+AWS Certified Solution Architect - Associate.
+
+- [Get in touch via LinkedIn](https://www.linkedin.com/in/ari-feldman-02/)
+
 
 <!--
 **arifeld/arifeld** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
