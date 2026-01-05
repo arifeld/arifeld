@@ -6,6 +6,8 @@ Passion for creating real value through technology across both the commercial an
 
 AWS Certified Solution Architect - Associate.
 
+(Most repositories I work on are private).
+
 - [Get in touch via LinkedIn](https://www.linkedin.com/in/ari-feldman-02/)
 
 
